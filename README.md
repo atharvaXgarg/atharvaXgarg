@@ -95,7 +95,7 @@ AI Tools:
 <p>
    
   <p align="center">
-   <img src="[https://leetcode-badge-showcase.vercel.app/api?username=AtharvaGarg16&theme=black](https://leetcode-badge-showcase.vercel.app/api?username=AtharvaGarg16&theme=black)" alt="LeetCode Badges" />
+   <img src="https://leetcode-badge-showcase.vercel.app/api?username=AtharvaGarg16&theme=black&v=2" alt="LeetCode Badges" />
   </p>
    <p>
       
